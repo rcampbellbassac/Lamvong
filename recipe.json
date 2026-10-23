@@ -1,0 +1,31 @@
+{
+ "name": "Lamvong",
+ "slug": "Lamvong",
+ "native": "ລຳວົງ",
+ "version": "0.100",
+ "cat": "script",
+ "title": "Upright monoline",
+ "insp": "Dancing Script, Mali",
+ "bases": {
+  "lao": "lao-looped",
+  "thai": "thai-looped",
+  "khmer": "khmer",
+  "latin": "latin"
+ },
+ "recipe": [
+  {
+   "op": "wobble",
+   "amp": 3,
+   "wave": 420
+  },
+  {
+   "op": "nib",
+   "shape": "round",
+   "w": 36
+  },
+  {
+   "op": "shear",
+   "deg": 7
+  }
+ ]
+}
