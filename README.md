@@ -1,6 +1,6 @@
 # Lamvong ລຳວົງ
 
-**A free script display font for Lao, Thai, Khmer and English.** Free and open source under the [SIL Open Font License 1.1](OFL.txt). **Status: beta (version 0.100).**
+**A free script display font for Lao, Thai, Khmer and English.** Free and open source under the [SIL Open Font License 1.1](OFL.txt). **Status: beta (version 0.110).**
 
 [Try it online](https://rcampbellbassac.github.io/Lamvong/) · [Download](https://github.com/rcampbellbassac/Lamvong/releases/latest/download/Lamvong.zip) · [ລາວ](#ລາວ) · [ไทย](#ไทย) · [ខ្មែរ](#ខ្មែរ)
 
@@ -26,7 +26,7 @@ For websites, use the WOFF2 file.
 
 ## License and credits
 
-Designed by Robert Martin Campbell. Letters derived from Noto Sans Lao, Noto Sans Thai, Noto Sans Khmer and Noto Sans by the Noto Project Authors. Free to use, share and change under the SIL Open Font License 1.1, including for commercial work. See [FONTLOG.txt](FONTLOG.txt).
+Designed by Robert Martin Campbell. Letters derived from Noto Sans Lao Looped, Noto Sans Thai Looped, Noto Sans Khmer and Noto Sans by the Noto Project Authors. Free to use, share and change under the SIL Open Font License 1.1, including for commercial work. See [FONTLOG.txt](FONTLOG.txt).
 
 ---
 
@@ -34,9 +34,9 @@ Designed by Robert Martin Campbell. Letters derived from Noto Sans Lao, Noto San
 
 **ຟອນພາດຫົວແບບອັກສອນລາຍມື (Script) ຟຣີ ສຳລັບພາສາລາວ, ໄທ, ຂະເໝນ ແລະ ອັງກິດ.**
 
-ຊື່ Lamvong (ລຳວົງ) ໝາຍເຖິງການຟ້ອນລຳວົງທີ່ເປັນວັດທະນະທຳຮ່ວມຂອງລາວ, ໄທ ແລະ ກຳປູເຈຍ ເປັນອັກສອນລາຍມືຕົວຕັ້ງທີ່ເບິ່ງເປັນມິດ. ຕົວອັກສອນຖືກວາດດ້ວຍເສັ້ນຂະໜາດເທົ່າກັນແບບຕົວຕັ້ງບົນໂຄງສ້າງຟອນ Noto ແບບບາງ ໂດຍໄດ້ແຮງບັນດານໃຈຈາກ Dancing Script ແລະ Mali.
+ຊື່ Lamvong (ລຳວົງ) ໝາຍເຖິງການຟ້ອນລຳວົງທີ່ເປັນວັດທະນະທຳຮ່ວມຂອງລາວ, ໄທ ແລະ ກຳປູເຈຍ ເປັນອັກສອນລາຍມືຕົວຕັ້ງທີ່ເບິ່ງເປັນມິດ. ຕົວອັກສອນຖືກແຕ້ມດ້ວຍເສັ້ນຂະໜາດເທົ່າກັນແບບຕົວຕັ້ງເທິງໂຄງສ້າງຟອນ Noto ແບບບາງ ໂດຍໄດ້ແຮງບັນດານໃຈຈາກ Dancing Script ແລະ Mali.
 
-> ຟອນນີ້ຍັງຢູ່ໃນລຸ້ນທົດລອງ ໂດຍສ້າງຈາກຟອນ Noto ດ້ວຍການຈຳລອງລາຍເສັ້ນປາກກາ ຫຼື ຟອຍທາສີ ຕົວອັກສອນບາງຕົວຈຶ່ງຍັງຕ້ອງປັບແຕ່ງເພີ່ມເຕີມ ຄຳແນະນຳຂອງທ່ານຈະຊ່ວຍໃຫ້ຟອນນີ້ດີຂຶ້ນ.
+> ຟອນນີ້ຍັງຢູ່ໃນລຸ້ນທົດລອງ ໂດຍສ້າງຈາກຟອນ Noto ດ້ວຍການຈຳລອງລາຍເສັ້ນປາກກາ ຫຼື ພູ່ກັນ ຕົວອັກສອນບາງຕົວຈຶ່ງຍັງຕ້ອງປັບແຕ່ງເພີ່ມເຕີມ ຄຳແນະນຳຂອງທ່ານຈະຊ່ວຍໃຫ້ຟອນນີ້ດີຂຶ້ນ.
 
 1. ດາວໂຫຼດໄຟລ໌ zip ຈາກລຸ້ນຫຼ້າສຸດ.
 2. ແຕກໄຟລ໌ zip ແລ້ວເປີດໄຟລ໌ TTF.
@@ -68,7 +68,7 @@ Designed by Robert Martin Campbell. Letters derived from Noto Sans Lao, Noto San
 
 ## ខ្មែរ
 
-**ពុម្ពអក្សរក្បាច់បែបអក្សរជ្រៀង (Script) ឥតគិតថ្លៃ សម្រាប់ភាសាឡាវ ថៃ ខ្មែរ និងអង់គ្លេស។**
+**ពុម្ពអក្សរក្បាច់បែបអក្សរវិចិត្រ (Script) ឥតគិតថ្លៃ សម្រាប់ភាសាឡាវ ថៃ ខ្មែរ និងអង់គ្លេស។**
 
 ឈ្មោះ Lamvong (ລຳວົງ) សំដៅលើរបាំរាំវង់ដែលជាវប្បធម៌រួមរបស់ឡាវ ថៃ និងកម្ពុជា ដែលជាអក្សរឈរមើលទៅរួសរាយរាក់ទាក់។ តួអក្សរត្រូវបានគូរដោយគំនូសស្មើទម្រង់ឈរនៅលើទម្រង់ស្ដើងនៃពុម្ពអក្សរ Noto ដោយទទួលការបំផុសគំនិតពី Dancing Script និង Mali។
 
